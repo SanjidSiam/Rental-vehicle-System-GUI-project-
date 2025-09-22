@@ -1,0 +1,21 @@
+
+B001;Yamaha R15
+B002;Honda CBR
+B003;Suzuki Gixxer
+B004;KTM Duke
+B005;Bajaj Pulsar
+B006;TVS Apache
+B007;Hero Splendor
+B008;Honda CB Shine
+B009;Royal Enfield Classic
+B010;KTM RC200
+B011;Yamaha FZ
+B012;Suzuki Access
+B013;Honda Activa
+B014;Bajaj Platina
+B015;Hero Passion
+B016;TVS Victor
+B017;KTM Duke 250
+B018;Yamaha MT15
+B019;Honda CB Hornet
+B020;Suzuki Intruder

@@ -1,0 +1,21 @@
+C001;Toyota Corolla
+C002;Honda Civic
+C003;Nissan Altima
+C004;Ford Focus
+C005;Hyundai Elantra
+C006;Mazda 3
+C007;Kia Rio
+C008;Ford Fiesta
+C009;Toyota Camry
+C010;Honda Accord
+C011;BMW 3 Series
+C012;Audi A4
+C013;Mercedes C-Class
+C014;Volkswagen Passat
+C015;Skoda Octavia
+C016;Hyundai Sonata
+C017;Nissan Sentra
+C018;Kia Optima
+C019;Ford Mustang
+C020;Chevrolet Malibu
+

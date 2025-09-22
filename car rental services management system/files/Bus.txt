@@ -1,0 +1,21 @@
+BU001;Volvo 9700;Rahim
+BU002;Mercedes Tourismo;Karim
+BU003;Scania K360;Jamal
+BU004;Ashok Leyland;Rafiq
+BU005;Tata Marcopolo;Habib
+BU006;Eicher Pro;Salam
+BU007;Iveco Bus;Fahim
+BU008;Hyundai Universe;Sabbir
+BU009;King Long XMQ;Anis
+BU010;Higer KLQ;Rashed
+BU011;Volvo B9R;Shakil
+BU012;Mercedes O500;Nayeem
+BU013;Scania Touring;Javed
+BU014;Ashok Leyland Viking;Tariq
+BU015;Tata Starbus;Imran
+BU016;Eicher Skyline;Suhail
+BU017;Iveco Crossway;Khalid
+BU018;Hyundai Aero;Azad
+BU019;King Long XMQ6127;Biplob
+BU020;Higer KLQ6129;Rony
+

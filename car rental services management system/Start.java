@@ -1,0 +1,11 @@
+import entity.*;
+import manager.*;
+import gui.*;
+
+public class Start 
+{
+    public static void main(String[] args) 
+	{
+        InventoryPage ip = new InventoryPage();
+    }
+}
